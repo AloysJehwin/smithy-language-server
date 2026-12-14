@@ -10,6 +10,7 @@
 
 * Fixed document symbols, folding ranges, and inlay hints being empty for an open Smithy file that isn't in a project when the server starts ([#335](https://github.com/smithy-lang/smithy-language-server/pull/335))
 * Fixed hover and other requests landing on the wrong shape after opening a Smithy file whose text differs from the file on disk, like unsaved changes or other line endings ([#337](https://github.com/smithy-lang/smithy-language-server/pull/337))
+* Fixed hover and completion in a build file finding the wrong key after opening it with text that differs from the file on disk, and closing a build file not discarding its unsaved changes ([#338](https://github.com/smithy-lang/smithy-language-server/pull/338))
 
 ### Other
 
